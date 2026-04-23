@@ -4,34 +4,34 @@ Es importante que **NO** hagas merge de tu PR tu mismo hasta que un mentor lo re
 
 ## Resumen de la misión
 
-<!-- Explica en 2-5 líneas qué misión estás entregando y qué resolviste. -->
+Entrego la misión 1 de la ruta novata, la cual consiste en un blog personal. Se compone de 4 archivos, un archivo index.html, y otros tres para los articulos que llevo hasta ahora. Sobre la distribución de la página, esta incluye el nombre del blog, una sección "sobre mí" y otra con las entradas.
 
 ### Misión
 
-<!-- Ejemplo: Misión 1 - HTML semántico -->
+Misión 1 - HTML semántico
 
 ### ¿Qué implementaste?
 
-<!-- Lista breve de cambios realizados. -->
-
-
+El proyecto que decidí implementar para completar la misión 1 es una entrada de blog. A nivel de estructura, se compone de 4 archivos, un archivo index.html, y otros tres para los articulos que llevo hasta ahora. Sobre la distribución de la página web, esta incluye el nombre de mi blog, una sección "sobre mí" y otra con el nombre y la descripción de las entradas, enlazadas a  las páginas que les corresponden.
 
 ## Checklist de entrega
 
 Marca con `x` lo que ya cumpliste:
 
-- [ ] Mi rama sigue el formato de la misión (ejemplo: `mision-x`).
-- [ ] Hice commit(s) con mensajes claros.
-- [ ] Subí mis cambios a GitHub (`git push origin mi-rama`).
-- [ ] Mi PR apunta desde mi rama hacia `main`.
-- [ ] Revisé mi código antes de abrir el PR.
-- [ ] Probé que el resultado funciona correctamente.
-- [ ] No hice merge por mi cuenta.
+- [x] Mi rama sigue el formato de la misión (ejemplo: `mision-x`).
+- [x] Hice commit(s) con mensajes claros.
+- [x] Subí mis cambios a GitHub (`git push origin mi-rama`).
+- [x] Mi PR apunta desde mi rama hacia `main`.
+- [x] Revisé mi código antes de abrir el PR.
+- [x] Probé que el resultado funciona correctamente.
+- [x] No hice merge por mi cuenta.
 
 
 ## Uso de IA (obligatorio si aplica)
 
 Según las reglas del repositorio, el uso de IA para resolver misiones está restringido.
 
-- [ ] No usé IA para resolver la misión.
+- [x] No usé IA para resolver la misión.
 - [ ] Sí usé IA y agregué/actualicé `IA.md` con los chats correspondientes.
+
+No obstante, utilicé la guía de Introducción a HTML que se encuentra como enlace en la página de HTML semático que nos entregaron.
